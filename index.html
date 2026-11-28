@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Andrzej Sapkowski - książki, cytaty i kolejność czytania sagi o wiedźminie</title>
+<meta name="description" content="Nieoficjalna strona fanowska o twórczości Andrzeja Sapkowskiego: od czego zacząć, kolejność czytania sagi o wiedźminie, książki, ebooki, audiobooki, cytaty i streszczenia.">
+<meta name="theme-color" content="#12151B">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cg-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ss-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" media="(max-aspect-ratio: 1/1)" imagesrcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-aspect-ratio: 1.0001/1)" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w, img/hero-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Cormorant";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/cg-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Cormorant";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/cg-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Cormorant";font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/cgi-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Cormorant";font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/cgi-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Source Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/ss-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
+@font-face{font-family:"Source Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/ss-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--krew:#A3161C;--krew-2:#82100F;--fiolet:#4B2C82;--fiolet-2:#3A206A;--atrament:#12151B;--atrament-2:#1C2029;--stal:#2B323C;--tekst:#171A20;--szary:#58606B;--tlo:#F2F3F5;--linia:#DCDFE4;--max:1240px;--serif:"Cormorant",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;font-family:"Source Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(38px,4.6vw,60px)}
+h3{font-size:clamp(26px,2.4vw,32px)}
+/* motyw: szlak - kreska z rombem */
+.szlak-kreska{display:flex;align-items:center;gap:0;margin-top:18px;width:120px}
+.szlak-kreska::before{content:"";flex:1;height:2px;background:var(--krew)}
+.szlak-kreska::after{content:"";width:10px;height:10px;border:2px solid var(--krew);transform:rotate(45deg);margin-left:-1px;background:#fff}
+.ciemna .szlak-kreska::after{background:var(--atrament)}
+.szara .szlak-kreska::after{background:var(--tlo)}
+.lead{font-size:clamp(18px,1.5vw,20px);color:var(--szary);max-width:64ch;margin:22px 0 0}
+section{padding:clamp(68px,8vw,120px) 0}
+.szara{background:var(--tlo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:2px;font:inherit;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-krew{background:var(--krew);color:#fff}
+.btn-krew:hover{background:var(--krew-2)}
+.btn-fiolet{background:var(--fiolet);color:#fff}
+.btn-fiolet:hover{background:var(--fiolet-2)}
+.btn-jasny{color:#fff;border-color:rgba(255,255,255,.75);background:rgba(18,21,27,.2)}
+.btn-jasny:hover{background:#fff;color:var(--atrament)}
+.btn-obrys{border-color:var(--atrament);color:var(--atrament);background:transparent}
+.btn-obrys:hover{background:var(--atrament);color:#fff}
+.btn small{font-weight:400;font-size:14px;opacity:.85}
+.znak{width:18px;height:18px;flex:none}
+
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.top.jasny{background:#fff;box-shadow:0 1px 0 var(--linia)}
+.marka{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:#fff;flex-wrap:wrap;row-gap:2px}
+.top.jasny .marka{color:var(--atrament)}
+.marka b{font-family:var(--serif);font-size:27px;font-weight:700;line-height:1}
+.marka span{font-size:13px;line-height:1;padding:5px 8px;border:1px solid currentColor;opacity:.85;white-space:nowrap}
+.menu{display:flex;align-items:center;gap:26px}
+.menu a{text-decoration:none;color:#fff;font-weight:600;font-size:16px}
+.top.jasny .menu a{color:var(--atrament)}
+.menu a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.top.jasny .menu a:hover{color:var(--krew)}
+.menu a.akt{text-decoration:underline;text-decoration-color:var(--krew);text-decoration-thickness:2px;text-underline-offset:8px}
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;color:#fff;cursor:pointer;padding:12px}
+.top.jasny .burger{color:var(--atrament)}
+.burger span{display:block;height:2px;background:currentColor;margin:5px 0;transition:transform .2s,opacity .2s}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:120px 0 clamp(48px,7vh,88px);overflow:hidden;background:var(--atrament)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:35% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,18,.86) 0%,rgba(12,14,18,.62) 42%,rgba(12,14,18,.12) 78%),linear-gradient(0deg,rgba(12,14,18,.7) 0%,rgba(12,14,18,0) 45%),linear-gradient(180deg,rgba(12,14,18,.55) 0%,rgba(12,14,18,0) 22%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-tresc{max-width:900px}
+.hero h1{font-size:clamp(40px,5.6vw,80px);line-height:1.02}
+.hero h1 em{font-style:italic;font-weight:600;color:#F0D9D6;display:block;font-size:.62em;line-height:1.15;margin-top:12px}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:58ch;margin:24px 0 0;color:rgba(255,255,255,.9)}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero .fan{margin:22px 0 0;font-size:15px;color:rgba(255,255,255,.75);display:flex;align-items:center;gap:10px}
+.hero .fan::before{content:"";width:8px;height:8px;border:1.5px solid currentColor;transform:rotate(45deg);flex:none}
+
+/* wstep */
+.wstep .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.wstep blockquote{margin:0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(28px,3vw,40px);line-height:1.25;color:var(--atrament);position:relative;padding-left:32px;border-left:3px solid var(--krew)}
+.wstep blockquote footer{font-family:"Source Sans",sans-serif;font-style:normal;font-size:16px;color:var(--szary);margin-top:18px;font-weight:600}
+.wstep p{margin:0 0 16px;color:var(--szary)}
+.wstep p:first-child{color:var(--tekst);font-size:20px}
+.link-strzalka{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--krew);text-decoration:none;border-bottom:2px solid transparent}
+.link-strzalka:hover{border-color:var(--krew)}
+
+/* od czego zaczac - szlak */
+.start-glowa{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.szlak{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:0;position:relative;counter-reset:krok}
+.szlak::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:23px;height:2px;background:var(--atrament)}
+.szlak li{position:relative;text-align:center;padding:0 8px}
+.szlak .wezel{width:34px;height:34px;margin:6px auto 0;transform:rotate(45deg);background:var(--tlo);border:2px solid var(--atrament);display:grid;place-items:center;position:relative;z-index:1}
+.szlak .wezel b{transform:rotate(-45deg);font-family:var(--serif);font-size:20px;line-height:1}
+.szlak li:first-child .wezel{background:var(--krew);border-color:var(--krew);color:#fff}
+.szlak h3{font-size:clamp(21px,1.75vw,26px);margin-top:26px}
+.szlak a{text-decoration:none}
+.szlak a:hover h3{color:var(--krew)}
+.szlak .typ{display:block;font-size:15px;color:var(--szary);margin-top:6px;line-height:1.35}
+.szlak-dalej{margin-top:48px;padding-top:32px;border-top:1px solid var(--linia);display:grid;grid-template-columns:auto 1fr 1fr;gap:20px 40px;align-items:start}
+.szlak-dalej > b{font-family:var(--serif);font-size:26px;line-height:1.1;padding-top:2px}
+.szlak-dalej p{margin:0;color:var(--szary);font-size:17px}
+.szlak-dalej p strong{color:var(--tekst);display:block;font-family:var(--serif);font-size:24px;line-height:1.15;margin-bottom:4px}
+
+/* okladka zastepcza */
+.okladka{position:relative;aspect-ratio:2/3;background:var(--atrament);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:10% 9%;text-align:center;overflow:hidden}
+.okladka::before{content:"";position:absolute;inset:6%;border:1px solid rgba(255,255,255,.28);pointer-events:none}
+.okladka::after{content:"";position:absolute;left:50%;top:37%;width:10%;aspect-ratio:1;border:1.5px solid var(--krew);transform:translate(-50%,-50%) rotate(45deg);opacity:.9}
+.okladka .autor{font-size:.62em;letter-spacing:.14em;opacity:.75;position:relative}
+.okladka .tytul{font-family:var(--serif);font-weight:700;font-size:1.25em;line-height:1.05;position:relative;margin-top:auto;margin-bottom:auto;padding:24% 0 0}
+.okladka .podpis{font-size:.5em;opacity:.6;position:relative;letter-spacing:.04em}
+.okladka.husycka{background:var(--stal)}
+.okladka.husycka::after{border-color:#C9A15A}
+.okladka.inne{background:var(--fiolet-2)}
+
+/* ksiazki - karta wyrozniona */
+.karta-glowna{margin-top:52px;display:grid;grid-template-columns:minmax(220px,330px) 1fr;gap:clamp(28px,4vw,64px);align-items:start;background:#fff;border:1px solid var(--linia);padding:clamp(22px,3vw,44px)}
+.karta-glowna .okladka{font-size:clamp(22px,2.2vw,30px)}
+.karta-glowna .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;color:var(--szary);font-size:16px}
+.karta-glowna .meta span+span::before{content:"";display:inline-block;width:6px;height:6px;border:1.5px solid var(--krew);transform:rotate(45deg);margin-right:14px;vertical-align:2px}
+.karta-glowna h3{font-size:clamp(34px,3.6vw,48px)}
+.karta-glowna .opis{margin:20px 0 0;max-width:62ch}
+.opowiadania{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.opowiadania li{font-size:15px;padding:5px 12px;border:1px solid var(--linia);background:var(--tlo)}
+.karta-glowna blockquote{margin:24px 0 0;padding:18px 22px;border-left:3px solid var(--krew);background:var(--tlo);font-family:var(--serif);font-style:italic;font-size:clamp(22px,2vw,26px);line-height:1.3}
+.karta-glowna blockquote footer{font-family:"Source Sans",sans-serif;font-style:normal;font-size:15px;color:var(--szary);margin-top:8px}
+.karta-glowna .akcje{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.karta-glowna .dalej{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px;font-size:16px}
+.afiliacja{font-size:14px;color:var(--szary);margin:14px 0 0}
+
+/* ksiazki - karuzela */
+.rzad-glowa{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-top:72px}
+.rzad-glowa h3{font-size:clamp(28px,2.6vw,36px)}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:48px;height:48px;border:2px solid var(--atrament);background:#fff;color:var(--atrament);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.strzalki button:hover{background:var(--atrament);color:#fff}
+.strzalki svg{width:20px;height:20px}
+.karuzela{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*24px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 0 12px;margin-top:0;scrollbar-width:thin;overscroll-behavior-x:contain;cursor:grab}
+.karuzela.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.karuzela.ciagnie *{pointer-events:none}
+.ksiazka{scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid var(--linia);background:#fff}
+.ksiazka .okladka{font-size:20px}
+.ksiazka .tresc{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.ksiazka h4{font-family:var(--serif);font-size:27px;line-height:1.1;margin:0}
+.ksiazka .typ{font-size:15px;color:var(--szary);margin-top:4px}
+.ksiazka p{font-size:16px;margin:12px 0 0;flex:1}
+.ksiazka .linki{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.ksiazka .linki a{flex:1;min-height:44px;font-size:15px;padding:0 12px}
+
+/* czytac czy sluchac */
+.ciemna{background:var(--atrament);color:#fff}
+.ciemna .lead{color:rgba(255,255,255,.78)}
+.panele{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:52px}
+.panel{position:relative;padding:clamp(28px,3.4vw,48px);border:1px solid rgba(255,255,255,.16);background:var(--atrament-2);display:flex;flex-direction:column}
+.panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--krew)}
+.panel.audio::before{background:#8A6BD1}
+.panel .znak-duzy{width:54px;height:54px;color:#fff;opacity:.9}
+.panel h3{margin-top:22px;font-size:clamp(30px,3vw,40px)}
+.panel p{color:rgba(255,255,255,.8);margin:14px 0 0}
+.panel ul{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.panel li{font-size:15px;padding:5px 12px;border:1px solid rgba(255,255,255,.2)}
+.panel .akcje{margin-top:auto;padding-top:28px}
+
+/* nie tylko wiedzmin */
+.inne-uklad{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:52px}
+.trylogia{background:#fff;border:1px solid var(--linia);padding:clamp(24px,3vw,40px)}
+.trylogia > p{color:var(--szary);margin:12px 0 0}
+.tomy{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0}
+.tomy li{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--linia)}
+.tomy .nr{width:30px;height:30px;transform:rotate(45deg);border:2px solid var(--stal);display:grid;place-items:center;margin-left:6px}
+.tomy .nr b{transform:rotate(-45deg);font-family:var(--serif);font-size:18px}
+.tomy h4{font-family:var(--serif);font-size:25px;margin:0;line-height:1.1}
+.tomy p{margin:2px 0 0;font-size:16px;color:var(--szary)}
+.tomy a.btn{min-height:42px;font-size:15px;padding:0 14px}
+.pojedyncze{display:grid;gap:24px}
+.pojedyncza{background:#fff;border:1px solid var(--linia);padding:24px 26px;display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center}
+.pojedyncza h4{font-family:var(--serif);font-size:27px;margin:0;line-height:1.1}
+.pojedyncza .typ{font-size:15px;color:var(--szary)}
+.pojedyncza p{grid-column:1/-1;margin:4px 0 0;font-size:16px}
+.pojedyncza a.btn{min-height:42px;font-size:15px;padding:0 14px;grid-row:1/3;grid-column:2}
+
+/* cytaty */
+.cytaty{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:52px}
+.cytat{grid-column:span 2;margin:0;padding:28px 28px 24px;background:var(--tlo);display:flex;flex-direction:column;position:relative}
+.cytat:nth-child(1),.cytat:nth-child(2){grid-column:span 3}
+.cytat::before{content:"";position:absolute;left:28px;top:0;width:44px;height:3px;background:var(--krew)}
+.cytat blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(23px,2vw,27px);line-height:1.3;flex:1}
+.cytat:nth-child(1) blockquote,.cytat:nth-child(2) blockquote{font-size:clamp(25px,2.4vw,32px)}
+.cytat figcaption{margin-top:18px;font-size:15px;color:var(--szary);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cytat figcaption a{color:var(--krew);font-weight:700;text-decoration:none}
+.cytat figcaption a:hover{text-decoration:underline}
+.streszczenia{margin-top:56px;padding-top:36px;border-top:1px solid var(--linia);display:grid;grid-template-columns:260px 1fr;gap:24px 40px}
+.streszczenia h3{font-size:clamp(26px,2.4vw,32px)}
+.streszczenia p{margin:8px 0 0;color:var(--szary);font-size:16px}
+.streszczenia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+.streszczenia li a{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--linia);text-decoration:none;font-weight:600}
+.streszczenia li a::after{content:"→";color:var(--krew)}
+.streszczenia li a:hover{color:var(--krew)}
+
+/* stopka */
+.stopka{background:var(--tlo);padding:56px 0 28px;border-top:1px solid var(--linia);font-size:16px;color:var(--szary)}
+.stopka-siatka{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.stopka .marka{color:var(--atrament)}
+.stopka .marka b{font-size:28px}
+.stopka p{margin:14px 0 0;max-width:46ch}
+.stopka h4{font-family:var(--serif);font-size:22px;color:var(--atrament);margin:0 0 12px}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--krew)}
+.stopka-dol{margin-top:40px;padding-top:22px;border-top:1px solid var(--linia);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;font-size:14px}
+.stopka-dol .szlak-kreska{margin:0;width:70px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){
+ .karuzela{grid-auto-columns:calc((100% - 2*24px)/3)}
+ .szlak h3{font-size:20px}
+}
+@media (max-width:1020px){
+ .menu{position:fixed;inset:76px 0 auto;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px;box-shadow:0 12px 24px rgba(0,0,0,.12);display:none}
+ .menu.otwarte{display:flex}
+ .menu a,.top.jasny .menu a{color:var(--atrament);padding:14px 0;border-bottom:1px solid var(--linia);font-size:18px}
+ .burger{display:block}
+ .top.menu-otwarte{background:#fff}
+ .top.menu-otwarte .marka,.top.menu-otwarte .burger{color:var(--atrament)}
+ .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+ .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .wstep .wrap{grid-template-columns:1fr}
+ .szlak{grid-template-columns:1fr;gap:0;margin-top:40px;max-width:560px}
+ .szlak::before{left:17px;right:auto;top:20px;bottom:40px;width:2px;height:auto}
+ .szlak li{display:grid;grid-template-columns:36px 1fr;column-gap:22px;text-align:left;padding:0 0 22px}
+ .szlak .wezel{margin:4px 0 0 1px;width:32px;height:32px;grid-row:1/3}
+ .szlak h3{margin-top:0;font-size:25px}
+ .szlak .typ{margin-top:2px}
+ .szlak-dalej{grid-template-columns:1fr}
+ .karta-glowna{grid-template-columns:1fr}
+ .karta-glowna .okladka{max-width:260px;font-size:24px}
+ .panele,.inne-uklad{grid-template-columns:1fr}
+ .cytaty{grid-template-columns:1fr 1fr}
+ .cytat,.cytat:nth-child(1),.cytat:nth-child(2){grid-column:span 1}
+ .cytat:nth-child(1){grid-column:span 2}
+ .streszczenia{grid-template-columns:1fr}
+ .streszczenia ul{grid-template-columns:1fr 1fr}
+ .stopka-siatka{grid-template-columns:1fr 1fr}
+ .stopka-siatka > div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+ .karuzela{grid-auto-columns:72%}
+ .strzalki{display:none}
+}
+@media (max-width:640px){
+ body{font-size:17px}
+ .wrap{padding:0 18px}
+ .top .wrap{height:68px}
+ .menu{inset:68px 0 auto}
+ html{scroll-padding-top:68px}
+ .marka b{font-size:23px}
+ .marka span{font-size:12px;padding:4px 7px}
+ .hero{padding:96px 0 32px;align-items:flex-end}
+ .hero::after{background:linear-gradient(0deg,rgba(12,14,18,.94) 0%,rgba(12,14,18,.78) 42%,rgba(12,14,18,.2) 72%,rgba(12,14,18,.5) 100%)}
+ .hero h1{font-size:clamp(33px,9.4vw,42px)}
+ .hero h1 em{font-size:.6em;margin-top:10px}
+ .hero p{font-size:17px;margin-top:16px;line-height:1.5}
+ .hero .akcje{margin-top:26px;gap:10px}
+ .hero .akcje .btn{flex:1 1 100%}
+ .hero .fan{margin-top:16px;font-size:14px}
+ .start-glowa{grid-template-columns:1fr}
+ .start-glowa .btn{justify-self:start}
+ .cytaty{grid-template-columns:1fr}
+ .cytat,.cytat:nth-child(1),.cytat:nth-child(2){grid-column:span 1}
+ .cytat{padding:24px 22px 20px}
+ .cytat::before{left:22px}
+ .streszczenia ul{grid-template-columns:1fr}
+ .tomy li{grid-template-columns:40px 1fr;row-gap:10px}
+ .tomy a.btn{grid-column:2;justify-self:start}
+ .pojedyncza{grid-template-columns:1fr}
+ .pojedyncza a.btn{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}
+ .karta-glowna .akcje .btn{flex:1 1 100%}
+ .stopka-siatka{grid-template-columns:1fr 1fr;gap:28px 20px}
+}
+@media (max-width:640px) and (max-height:700px){
+ .hero{padding-top:84px}
+ .hero h1{font-size:31px}
+ .hero p{font-size:16px;margin-top:12px}
+ .hero .akcje{margin-top:24px}
+ .hero .btn{min-height:48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="marka" href="#" aria-label="andrzejsapkowski.pl - strona główna"><b>Andrzej Sapkowski</b><span>strona fanowska</span></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#start">Od czego zacząć</a>
+   <a href="#ksiazki">Książki</a>
+   <a href="#czytac-czy-sluchac">Ebooki i audiobooki</a>
+   <a href="#nie-tylko-wiedzmin">Nie tylko Wiedźmin</a>
+   <a href="#cytaty">Cytaty</a>
+   <a href="#streszczenia">Streszczenia</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+ <picture>
+  <source media="(max-aspect-ratio: 1/1)" type="image/webp" srcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1200.webp 1200w" sizes="100vw">
+  <img src="img/hero-1600.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="Stary bukowy las we mgle, światło przebija się między pniami" fetchpriority="high" decoding="async">
+ </picture>
+ <div class="wrap">
+  <div class="hero-tresc">
+   <h1 id="h1">Andrzej Sapkowski: książki, cytaty i kolejność czytania <em>Od którego tomu wyruszyć na wiedźmiński szlak?</em></h1>
+   <p>Nieoficjalna strona poświęcona twórczości Andrzeja Sapkowskiego. Saga o wiedźminie, Trylogia husycka, streszczenia i cytaty, które zapadły w pamięć czytelnikom.</p>
+   <div class="akcje">
+    <a class="btn btn-krew" href="#start">Od czego zacząć?</a>
+    <a class="btn btn-jasny" href="#ksiazki">Wszystkie książki</a>
+   </div>
+   <p class="fan">Strona fanowska, niezwiązana z autorem ani z wydawcami.</p>
+  </div>
+ </div>
+</section>
+
+<section class="wstep" aria-label="O autorze">
+ <div class="wrap">
+  <blockquote>„Andrzej Sapkowski jest pisarzem formatu Tolkiena, choć odeń różnym, bo zdecydowanie bliższym współczesności i obdarzony gorętszym słowiańskim temperamentem.”
+   <footer>„Polityka”</footer>
+  </blockquote>
+  <div>
+   <p>Jeden z najwybitniejszych pisarzy współczesnej fantasy, znany przede wszystkim z opowieści o Geralcie z Rivii.</p>
+   <p>Jego książki to nie tylko przygody z potworami w tle. To wybory moralne, zmagania z losem i poszukiwanie własnego miejsca w świecie pełnym niejednoznaczności, opowiedziane z humorem, ironią i słowiańskim temperamentem.</p>
+   <a class="link-strzalka" href="https://andrzejsapkowski.pl/o-autorze/">Więcej o autorze →</a>
+  </div>
+ </div>
+</section>
+
+<section class="szara" id="start" aria-labelledby="h-start">
+ <div class="wrap">
+  <div class="start-glowa">
+   <div>
+    <h2 id="h-start">Od czego zacząć?</h2>
+    <div class="szlak-kreska" aria-hidden="true"></div>
+    <p class="lead">Pierwszy raz w świecie wiedźmina? Najlepiej iść tą drogą, którą szli pierwsi czytelnicy: dwa zbiory opowiadań, a potem pięć tomów sagi.</p>
+   </div>
+   <a class="btn btn-obrys" href="https://andrzejsapkowski.pl/saga-o-wiedzminie-2/">Pełna kolejność czytania</a>
+  </div>
+  <ol class="szlak">
+   <li><span class="wezel"><b>1</b></span><a href="#ostatnie-zyczenie"><h3>Ostatnie życzenie</h3></a><span class="typ">opowiadania, 1993</span></li>
+   <li><span class="wezel"><b>2</b></span><a href="https://andrzejsapkowski.pl/mieczprzeznaczenia/"><h3>Miecz przeznaczenia</h3></a><span class="typ">opowiadania, 1993</span></li>
+   <li><span class="wezel"><b>3</b></span><a href="https://andrzejsapkowski.pl/krewelfow/"><h3>Krew elfów</h3></a><span class="typ">saga, tom 1, 1994</span></li>
+   <li><span class="wezel"><b>4</b></span><a href="https://andrzejsapkowski.pl/czaspogardy/"><h3>Czas pogardy</h3></a><span class="typ">saga, tom 2, 1995</span></li>
+   <li><span class="wezel"><b>5</b></span><a href="https://andrzejsapkowski.pl/chrzestognia/"><h3>Chrzest ognia</h3></a><span class="typ">saga, tom 3, 1996</span></li>
+   <li><span class="wezel"><b>6</b></span><a href="https://andrzejsapkowski.pl/wiezajaskolki/"><h3>Wieża Jaskółki</h3></a><span class="typ">saga, tom 4, 1997</span></li>
+   <li><span class="wezel"><b>7</b></span><a href="https://andrzejsapkowski.pl/panijeziora/"><h3>Pani Jeziora</h3></a><span class="typ">saga, tom 5, 1999</span></li>
+  </ol>
+  <div class="szlak-dalej">
+   <b>Dalej na szlaku</b>
+   <p><strong>Sezon burz</strong>Powieść z 2013 roku. Jeszcze jedna podróż z Geraltem, dokładnie taka, za którą kocha się ten świat.</p>
+   <p><strong>Rozdroże kruków</strong>Powieść z 2024 roku. Młody Geralt dopiero wchodzi na wiedźmiński szlak i jeszcze nie wie, jak bardzo zmieni go ten świat.</p>
+  </div>
+ </div>
+</section>
+
+<section id="ksiazki" aria-labelledby="h-ksiazki">
+ <div class="wrap">
+  <h2 id="h-ksiazki">Książki o wiedźminie</h2>
+  <div class="szlak-kreska" aria-hidden="true"></div>
+  <p class="lead">Przy każdej książce krótki opis, cytat, streszczenie i miejsca, gdzie przeczytasz ją jako ebook albo posłuchasz audiobooka.</p>
+
+  <article class="karta-glowna" id="ostatnie-zyczenie">
+   <div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Ostatnie życzenie"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Ostatnie życzenie</span><span class="podpis">miejsce na okładkę wydawcy</span></div>
+   <div>
+    <h3>Ostatnie życzenie</h3>
+    <div class="meta"><span>zbiór opowiadań</span><span>superNOWA</span><span>pierwsze wydanie 1993</span><span>tom 1 na szlaku</span></div>
+    <p class="opis">Tu wszystko się zaczęło: pierwsze spotkanie z Geraltem z Rivii i światem, do którego wraca się latami. Opowiadania spina ramowy „Głos rozsądku”, a pozostałe historie uzupełniają go i składają się w jedną opowieść o wiedźminie, który nie jest rębajłą pokroju Conana, tylko mistrzem miecza strzegącym moralnej i biologicznej równowagi świata.</p>
+    <ul class="opowiadania" aria-label="Opowiadania w zbiorze">
+     <li>Głos rozsądku</li><li>Wiedźmin</li><li>Ziarno prawdy</li><li>Mniejsze zło</li><li>Kwestia ceny</li><li>Kraniec świata</li><li>Ostatnie życzenie</li>
+    </ul>
+    <blockquote>„Bo byłby to pierwszy znany mi dowód na to, że niewiara ma jakąkolwiek moc.”<footer>Nenneke, opowiadanie „Głos rozsądku”</footer></blockquote>
+    <div class="akcje">
+     <a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-ostatnie-zyczenie-andrzej-sapkowski%2Cb386278.html" rel="sponsored noopener" target="_blank"><svg class="znak" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h10v15H5z M8 6h4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Czytaj ebook</a>
+     <a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-ostatnie-zyczenie-andrzej-sapkowski%2Cb612667.html%23audiobookretail" rel="sponsored noopener" target="_blank"><svg class="znak" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 12V10a6.5 6.5 0 0 1 13 0v2 M3.5 12h3v5h-3z M13.5 12h3v5h-3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Słuchaj audiobooka</a>
+    </div>
+    <div class="dalej">
+     <a class="link-strzalka" href="https://andrzejsapkowski.pl/ostatnie-zyczenie-cytaty/">Cytaty z opowiadań →</a>
+     <a class="link-strzalka" href="https://andrzejsapkowski.pl/ostatnie-zyczenie-streszczenie/">Streszczenie →</a>
+    </div>
+    <p class="afiliacja">Kupując przez linki do księgarń, wspierasz rozwój tej strony. Dziękuję!</p>
+   </div>
+  </article>
+
+  <div class="rzad-glowa">
+   <h3>Kolejne tomy</h3>
+   <div class="strzalki" aria-label="Przewijanie książek">
+    <button type="button" data-kier="-1" aria-label="Poprzednie książki"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button type="button" data-kier="1" aria-label="Następne książki"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+   </div>
+  </div>
+  <div class="karuzela" id="karuzela" tabindex="0" aria-label="Książki o wiedźminie">
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Miecz przeznaczenia"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Miecz przeznaczenia</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Miecz przeznaczenia</h4><span class="typ">opowiadania, 1993</span><p>Opowiadania, w których Wiedźmin staje się czymś znacznie więcej niż fantasy.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-miecz-przeznaczenia-andrzej-sapkowski%2Cb386175.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-miecz-przeznaczenia-andrzej-sapkowski%2Cb386175.html%23audiobookretail" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Krew elfów"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Krew elfów</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Krew elfów</h4><span class="typ">saga, tom 1, 1994</span><p>Początek wielkiej historii o Ciri, przeznaczeniu i wojnie, która zmieniła wszystko.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-krew-elfow-andrzej-sapkowski%2Cb456496.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-krew-elfow-andrzej-sapkowski%2Cb456496.html" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Czas pogardy"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Czas pogardy</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Czas pogardy</h4><span class="typ">saga, tom 2, 1995</span><p>Jedna z najmocniejszych i najbardziej przełomowych części całej sagi.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-czas-pogardy-andrzej-sapkowski%2Cb456494.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-czas-pogardy-andrzej-sapkowski%2Cb456494.html" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Chrzest ognia"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Chrzest ognia</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Chrzest ognia</h4><span class="typ">saga, tom 3, 1996</span><p>Drużyna Geralta w jednej z najlepszych i najbardziej klimatycznych podróży całej serii.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-chrzest-ognia-andrzej-sapkowski%2Cb610549.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-chrzest-ognia-andrzej-sapkowski%2Cb610549.html" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Wieża Jaskółki"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Wieża Jaskółki</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Wieża Jaskółki</h4><span class="typ">saga, tom 4, 1997</span><p>Mroczna, brutalna i pełna emocji część, w której los Ciri staje się coraz bardziej niebezpieczny.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-wieza-jaskolki-andrzej-sapkowski%2Cb456500.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_19?&amp;url=https%3A%2F%2Faudioteka.com%2Fpl%2Faudiobook%2Fwieza-jaskolki-tom-1%2F" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Pani Jeziora"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Pani Jeziora</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Pani Jeziora</h4><span class="typ">saga, tom 5, 1999</span><p>Finał sagi, do którego wielu fanów wraca najbardziej.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-pani-jeziora-andrzej-sapkowski%2Cb456498.html" rel="sponsored noopener" target="_blank">Ebook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Sezon burz"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Sezon burz</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Sezon burz</h4><span class="typ">powieść, 2013</span><p>Jeszcze jedna podróż z Geraltem, dokładnie taka, za którą kocha się ten świat.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-sezon-burz-andrzej-sapkowski%2Cb542142.html" rel="sponsored noopener" target="_blank">Ebook</a><a class="btn btn-fiolet" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-sezon-burz-andrzej-sapkowski%2Cb542142.html" rel="sponsored noopener" target="_blank">Audiobook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka" role="img" aria-label="Miejsce na okładkę wydawcy: Rozdroże kruków"><span class="autor">ANDRZEJ SAPKOWSKI</span><span class="tytul">Rozdroże kruków</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Rozdroże kruków</h4><span class="typ">powieść, 2024</span><p>Młody Geralt dopiero wchodzi na wiedźmiński szlak i jeszcze nie wie, jak bardzo zmieni go ten świat.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-rozdroze-krukow-andrzej-sapkowski%2Cb1319191.html" rel="sponsored noopener" target="_blank">Ebook</a></div></div></article>
+   <article class="ksiazka"><div class="okladka inne" role="img" aria-label="Miejsce na okładkę wydawcy: Wiedźmin. Szpony i kły"><span class="autor">ANDRZEJ SAPKOWSKI PRZEDSTAWIA</span><span class="tytul">Szpony i kły</span><span class="podpis">miejsce na okładkę wydawcy</span></div><div class="tresc"><h4>Szpony i kły</h4><span class="typ">antologia opowiadań, 2017</span><p>Powrót do świata Wiedźmina oczami różnych autorów i zupełnie nowych historii.</p><div class="linki"><a class="btn btn-krew" href="https://go.buybox.click/linkclick_306_9?&amp;url=https%3A%2F%2Fwww.legimi.pl%2Febook-wiedzmin-szpony-i-kly-antologia-opowiadan%2Cb542185.html" rel="sponsored noopener" target="_blank">Ebook</a></div></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="ciemna" id="czytac-czy-sluchac" aria-labelledby="h-czs">
+ <div class="wrap">
+  <h2 id="h-czs">Czytać czy słuchać?</h2>
+  <div class="szlak-kreska" aria-hidden="true"></div>
+  <p class="lead">Są historie, do których wraca się po latach. Wybierz swoją formę i wejdź do świata Sapkowskiego jeszcze raz.</p>
+  <div class="panele">
+   <div class="panel">
+    <svg class="znak-duzy" viewBox="0 0 54 54" aria-hidden="true"><path d="M27 12C21 8 13 8 7 10v32c6-2 14-2 20 2 6-4 14-4 20-2V10c-6-2-14-2-20 2zm0 0v32" fill="none" stroke="currentColor" stroke-width="2"/><path d="M27 4l3 3-3 3-3-3z" fill="#A3161C"/></svg>
+    <h3>Ebooki</h3>
+    <p>Wszystkie książki Andrzeja Sapkowskiego w wersji elektronicznej: saga o wiedźminie, Trylogia husycka i pozostałe tytuły, z opisem przy każdej pozycji.</p>
+    <ul><li>Saga o wiedźminie</li><li>Trylogia husycka</li><li>Żmija</li><li>Maladie</li><li>Historia i fantastyka</li></ul>
+    <div class="akcje"><a class="btn btn-krew" href="https://andrzejsapkowski.pl/ebooki/">Zobacz wszystkie ebooki</a></div>
+   </div>
+   <div class="panel audio">
+    <svg class="znak-duzy" viewBox="0 0 54 54" aria-hidden="true"><path d="M9 32v-5a18 18 0 0 1 36 0v5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 32h8v13H9zM37 32h8v13h-8z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M27 4l3 3-3 3-3-3z" fill="#8A6BD1"/></svg>
+    <h3>Audiobooki</h3>
+    <p>Saga o wiedźminie, Trylogia husycka i opowiadania do słuchania w drodze, na spacerze albo wieczorem, gdy oczy odpoczywają, a wyobraźnia nie.</p>
+    <ul><li>Ostatnie życzenie</li><li>Krew elfów</li><li>Sezon burz</li><li>Narrenturm</li><li>Droga, z której się nie wraca</li></ul>
+    <div class="akcje"><a class="btn btn-fiolet" href="https://andrzejsapkowski.pl/audiobooki/">Zobacz wszystkie audiobooki</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="szara" id="nie-tylko-wiedzmin" aria-labelledby="h-ntw">
+ <div class="wrap">
+  <h2 id="h-ntw">Nie tylko Wiedźmin</h2>
+  <div class="szlak-kreska" aria-hidden="true"></div>
+  <p class="lead">Andrzej Sapkowski to także historyczno-fantastyczna Trylogia husycka, mroczna powieść wojenna „Żmija”, opowiadania i eseje o literaturze.</p>
+  <div class="inne-uklad">
+   <div class="trylogia">
+    <h3>Trylogia husycka</h3>
+    <p>Cykl o przygodach Reynevana z Bielawy: medyka, romantycznego kochanka i husyckiego szpiega.</p>
+    <ol class="tomy">
+     <li><span class="nr"><b>1</b></span><div><h4>Narrenturm</h4><p>Mroczna, brutalna i genialnie napisana historia Reynevana w świecie pełnym chaosu i wojny. 2002</p></div><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/narrenturm/">Zobacz</a></li>
+     <li><span class="nr"><b>2</b></span><div><h4>Boży bojownicy</h4><p>Jeszcze więcej polityki, magii i brutalnej rzeczywistości średniowiecza. 2004</p></div><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/bozybojownicy/">Zobacz</a></li>
+     <li><span class="nr"><b>3</b></span><div><h4>Lux perpetua</h4><p>Wielki finał Trylogii husyckiej, pełen emocji, bitew i gorzkiego klimatu Sapkowskiego. 2006</p></div><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/luxperpetua/">Zobacz</a></li>
+    </ol>
+   </div>
+   <div class="pojedyncze">
+    <div class="pojedyncza"><h4>Żmija</h4><span class="typ">powieść, 2009</span><p>Najbardziej mroczna i brutalna powieść Sapkowskiego: wojna bez bohaterów i bez złudzeń.</p><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/zmija/">Zobacz</a></div>
+    <div class="pojedyncza"><h4>Maladie i inne opowiadania</h4><span class="typ">opowiadania, 2012</span><p>Sapkowski poza Wiedźminem: ironia, melancholia i historie, które pokazują jego wyjątkowy styl.</p><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/maladie-i-inne-opowiadania/">Zobacz</a></div>
+    <div class="pojedyncza"><h4>Historia i fantastyka</h4><span class="typ">wywiad-rzeka, 2005</span><p>Sapkowski o fantasy, mitach i literaturze w rozmowie ze Stanisławem Beresiem.</p><a class="btn btn-obrys" href="https://andrzejsapkowski.pl/historia-i-fantastyka/">Zobacz</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="cytaty" aria-labelledby="h-cytaty">
+ <div class="wrap">
+  <h2 id="h-cytaty">Cytaty, które zostają w pamięci</h2>
+  <div class="szlak-kreska" aria-hidden="true"></div>
+  <p class="lead">Najnowsze na stronie: cytaty uporządkowane według opowiadań i rozdziałów, od „Ostatniego życzenia” po „Rozdroże kruków”.</p>
+  <div class="cytaty">
+   <figure class="cytat"><blockquote>„Zawsze będą istoty, co nocą łomocą. A my, wiedźmini, jesteśmy od tego, by przyłomotać im.”</blockquote><figcaption><span>Vesemir z Kaer Morhen, „Sezon burz”</span><a href="https://andrzejsapkowski.pl/sezon-burz-cytaty/">Więcej cytatów</a></figcaption></figure>
+   <figure class="cytat"><blockquote>„Taki mam zwyczaj. Z nieba spadać potrzebującym. Bom jest wiedźminem.”</blockquote><figcaption><span>Preston Holt, „Rozdroże kruków”</span><a href="https://andrzejsapkowski.pl/rozdroze-krukow-cytaty/">Więcej cytatów</a></figcaption></figure>
+   <figure class="cytat"><blockquote>„Tu jest Brokilon – powiedziała hardo. – A to jest dziecko!”</blockquote><figcaption><span>„Miecz przeznaczenia”</span><a href="https://andrzejsapkowski.pl/miecz-przeznaczenia-cytaty-miecz-przeznaczenia/">Więcej cytatów</a></figcaption></figure>
+   <figure class="cytat"><blockquote>„Pieśni i ballady nie kończą się nigdy, o pani, bo poezja jest wieczna i nieśmiertelna.”</blockquote><figcaption><span>Jaskier, „Krew elfów”</span><a href="https://andrzejsapkowski.pl/krew-elfow-cytaty-rozdzial-pierwszy/">Więcej cytatów</a></figcaption></figure>
+   <figure class="cytat"><blockquote>„Niebezpieczeństwo jest ciche. Nie usłyszysz, gdy nadleci na szarych piórach.”</blockquote><figcaption><span>Ciri, „Czas pogardy”</span><a href="https://andrzejsapkowski.pl/czas-pogardy-cytaty-rozdzial-pierwszy/">Więcej cytatów</a></figcaption></figure>
+  </div>
+  <div class="streszczenia" id="streszczenia">
+   <div>
+    <h3>Streszczenia</h3>
+    <p>Fabuła tom po tomie, opowiadanie po opowiadaniu. Gdy chcesz przypomnieć sobie, co było wcześniej.</p>
+   </div>
+   <ul>
+    <li><a href="https://andrzejsapkowski.pl/ostatnie-zyczenie-streszczenie/">Ostatnie życzenie</a></li>
+    <li><a href="https://andrzejsapkowski.pl/miecz-przeznaczenia-streszczenie/">Miecz przeznaczenia</a></li>
+    <li><a href="https://andrzejsapkowski.pl/krew-elfow-streszczenie/">Krew elfów</a></li>
+    <li><a href="https://andrzejsapkowski.pl/czas-pogardy-streszczenie/">Czas pogardy</a></li>
+    <li><a href="https://andrzejsapkowski.pl/chrzest-ognia-streszczenie/">Chrzest ognia</a></li>
+    <li><a href="https://andrzejsapkowski.pl/wieza-jaskolki-streszczenie/">Wieża Jaskółki</a></li>
+    <li><a href="https://andrzejsapkowski.pl/pani-jeziora-streszczenie/">Pani Jeziora</a></li>
+    <li><a href="https://andrzejsapkowski.pl/narrenturm-streszczenie/">Narrenturm</a></li>
+    <li><a href="https://andrzejsapkowski.pl/zmija-streszczenie/">Żmija</a></li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div class="stopka-siatka">
+   <div>
+    <a class="marka" href="#"><b>Andrzej Sapkowski</b><span>strona fanowska</span></a>
+    <p>Nieoficjalna strona fanowska poświęcona twórczości Andrzeja Sapkowskiego. Nie jest związana z autorem ani z wydawcami. Linki do księgarń są linkami partnerskimi.</p>
+   </div>
+   <div>
+    <h4>Na stronie</h4>
+    <ul>
+     <li><a href="#start">Od czego zacząć</a></li>
+     <li><a href="#ksiazki">Książki</a></li>
+     <li><a href="https://andrzejsapkowski.pl/ebooki/">Ebooki</a></li>
+     <li><a href="https://andrzejsapkowski.pl/audiobooki/">Audiobooki</a></li>
+     <li><a href="https://andrzejsapkowski.pl/cytaty/">Cytaty</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>Kontakt</h4>
+    <ul>
+     <li><a href="mailto:polskafantastyka@poczta.fm">polskafantastyka@poczta.fm</a></li>
+     <li><a href="https://www.facebook.com/p/Andrzej-Sapkowski-100063782421587/" rel="noopener" target="_blank">Facebook</a></li>
+     <li><a href="https://andrzejsapkowski.pl/polityka-prywatnosci/">Polityka prywatności</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="stopka-dol">
+   <span>© 2026 andrzejsapkowski.pl</span>
+   <span>Zdjęcie lasu: Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rorup,_NSG_Roruper_Holz_--_2021_--_8126.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, CC BY-SA 4.0</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=andrzejsapkowski.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var top=document.getElementById('top'),b=document.getElementById('burger'),m=document.getElementById('menu');
+ function przewin(){top.classList.toggle('jasny',window.scrollY>40)}
+ przewin();window.addEventListener('scroll',przewin,{passive:true});
+ b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');m.classList.toggle('otwarte',o);top.classList.toggle('menu-otwarte',o)});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){b.setAttribute('aria-expanded','false');m.classList.remove('otwarte');top.classList.remove('menu-otwarte')}});
+ // karuzela: strzalki + przeciaganie mysza
+ var k=document.getElementById('karuzela');
+ document.querySelectorAll('.strzalki button').forEach(function(x){x.addEventListener('click',function(){var c=k.querySelector('.ksiazka');k.scrollBy({left:(c.offsetWidth+24)*+x.dataset.kier*2,behavior:'smooth'})})});
+ var start=0,poz=0,wcisk=false,ruch=false;
+ k.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;wcisk=true;ruch=false;start=e.clientX;poz=k.scrollLeft});
+ window.addEventListener('pointermove',function(e){if(!wcisk)return;var d=e.clientX-start;if(Math.abs(d)>5){ruch=true;k.classList.add('ciagnie')}if(ruch)k.scrollLeft=poz-d});
+ window.addEventListener('pointerup',function(){if(!wcisk)return;wcisk=false;k.classList.remove('ciagnie')});
+ k.addEventListener('click',function(e){if(ruch){e.preventDefault();ruch=false}},true);
+})();
+</script>
+</body>
+</html>
