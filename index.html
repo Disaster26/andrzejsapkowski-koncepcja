@@ -19,10 +19,12 @@
 @font-face{font-family:"Cormorant";font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/cgi-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
 @font-face{font-family:"Source Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/ss-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026,U+2192}
 @font-face{font-family:"Source Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/ss-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
-:root{--krew:#A3161C;--krew-2:#82100F;--fiolet:#4B2C82;--fiolet-2:#3A206A;--atrament:#12151B;--atrament-2:#1C2029;--stal:#2B323C;--tekst:#171A20;--szary:#58606B;--tlo:#F2F3F5;--linia:#DCDFE4;--max:1240px;--serif:"Cormorant",Georgia,"Times New Roman",serif}
+@font-face{font-family:"Cormorant fb";src:local("Georgia");size-adjust:89.1%;ascent-override:103.7%;descent-override:32.2%;line-gap-override:0%}
+@font-face{font-family:"Source Sans fb";src:local("Arial");size-adjust:88.6%;ascent-override:115.6%;descent-override:45.1%;line-gap-override:0%}
+:root{--krew:#A3161C;--krew-2:#82100F;--fiolet:#4B2C82;--fiolet-2:#3A206A;--atrament:#12151B;--atrament-2:#1C2029;--stal:#2B323C;--tekst:#171A20;--szary:#58606B;--tlo:#F2F3F5;--linia:#DCDFE4;--max:1240px;--serif:"Cormorant","Cormorant fb",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
-body{margin:0;font-family:"Source Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;font-size:18px;line-height:1.6;overflow-x:hidden}
+body{margin:0;font-family:"Source Sans","Source Sans fb",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;font-size:18px;line-height:1.6;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
@@ -216,6 +218,7 @@ section{padding:clamp(68px,8vw,120px) 0}
 .stopka a:hover{color:var(--krew)}
 .stopka-dol{margin-top:40px;padding-top:22px;border-top:1px solid var(--linia);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;font-size:14px}
 .stopka-dol .szlak-kreska{margin:0;width:70px}
+.stopka-dol .wylinka-badge{color:var(--tekst)}
 
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
 .wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
@@ -308,7 +311,7 @@ section{padding:clamp(68px,8vw,120px) 0}
 <body>
 <header class="top" id="top">
  <div class="wrap">
-  <a class="marka" href="#" aria-label="andrzejsapkowski.pl - strona główna"><b>Andrzej Sapkowski</b><span>strona fanowska</span></a>
+  <a class="marka" href="#"><b>Andrzej Sapkowski</b><span>strona fanowska</span></a>
   <nav class="menu" id="menu" aria-label="Menu główne">
    <a href="#start">Od czego zacząć</a>
    <a href="#ksiazki">Książki</a>
